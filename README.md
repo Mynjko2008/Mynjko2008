@@ -1,100 +1,77 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=DB282D&height=120&section=header" alt="header"/>
+# Arthur Mynjko
 
-<div align="center">
+### Systems Development Student | Web Developer
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00BFFF&size=30&center=true&vCenter=true&width=800&lines=Hi,+I'm+Arthur+Mynjko+%F0%9F%91%8B;Full+Stack+Web+Developer+in+training;From+S%C3%A3o+Paulo,+Brazil+%F0%9F%87%A7%F0%9F%87%B7;Self-taught+%7C+Cybersecurity+enthusiast)](https://git.io/typing-svg)
+I’m a Systems Development student from São Paulo, Brazil, interested in building useful applications and understanding how software works behind the scenes.
 
-<a href="https://www.linkedin.com/in/arthur-mynjko-985b482b3/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:amynjko@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-<a href="https://www.instagram.com/arthur_mynjko/"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://github.com/Mynjko2008"><img src="https://img.shields.io/github/followers/Mynjko2008?style=for-the-badge&logo=github" alt="GitHub followers"></a>
+My main interests are **backend development, web technologies, databases, and software engineering**. I enjoy learning by building projects, solving problems, and exploring new technologies.
 
-</div>
+[LinkedIn](https://www.linkedin.com/in/arthur-mynjko-985b482b3/) · [Email](mailto\:amynjko@gmail.com) · [GitHub](https://github.com/Mynjko2008)
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I started programming in **C#** at 15, building a music player **without even owning a computer**. Today I build full-stack web projects and keep learning every day.
-
-- 🎓 Studying **Technical Systems Development** at Escola Técnica Estadual Itaquera 1
-- 🏆 **1st place at Cultural Fair 2025** with a web-based item exchange system
-- 🔐 Interested in **cybersecurity** and system protection
-- 📚 Learning through Udemy, Fundação Bradesco and Hashtag
-- 📍 São Paulo, Brazil
+- 🎓 Technical degree student in Systems Development at ETEC Itaquera.
+- 💻 Focused on web development and backend programming.
+- 🏆 Awarded 1st place at the 2025 Cultural Fair with an educational item-exchange platform.
+- 📚 Always studying and improving my programming skills.
+- 🌎 Based in São Paulo, Brazil.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-**Working with**
+**Main Technologies**
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="32" alt="HTML5" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="32" alt="CSS3" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="JavaScript" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="32" alt="PHP" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="32" alt="MySQL" />
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,php,mysql](https://skillicons.dev/icons?i=html,css,js,php,mysql)" alt="HTML, CSS, JavaScript, PHP and MySQL" /> \</p>
 
-**Learning now**
+**Other Technologies**
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="32" alt="Node.js" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="32" alt="Express" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="32" alt="Angular" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="32" alt="React" />
+\<p>   \<img src="[https://skillicons.dev/icons?i=cs,java,python,git,github](https://skillicons.dev/icons?i=cs,java,python,git,github)" alt="C#, Java, Python, Git and GitHub" /> \</p>
 
-**Also experienced with**
+**Tools & Environment**
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="32" alt="C#" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="Python" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="32" alt="Git" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="32" alt="Figma" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="32" alt="Canva" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" height="32" alt="Illustrator" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="32" alt="Photoshop" />
-<img src="https://img.icons8.com/color/48/000000/coreldraw.png" height="32" alt="CorelDRAW" />
+\<p>   \<img src="[https://skillicons.dev/icons?i=vscode,visualstudio,figma,linux](https://skillicons.dev/icons?i=vscode,visualstudio,figma,linux)" alt="VS Code, Visual Studio, Figma and Linux" /> \</p>
 
 ---
 
-## 💡 Featured Projects
+## Featured Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| 🔄 **Item Exchange System** | Full-stack app for user trades with login, registration and an admin panel. Winner of Cultural Fair 2025. | PHP · MySQL · JS |
-| ✈️ **[FlyAway](https://mynjko2008.github.io/FlyAway/FlyAway.html)** | Modern, responsive travel platform. | HTML · CSS · JS |
-| 🌱 **Educational Projects** | Focused on sustainability and digital inclusion. | Web |
+### 🌱 Eco Troca Fácil
 
-<div align="center">
-  <a href="https://mynjko2008.github.io/FlyAway/FlyAway.html">
-    <img src="https://img.shields.io/badge/-Open+FlyAway-0d1117?style=for-the-badge&logo=github&logoColor=white&color=00BFFF" alt="Open FlyAway" />
-  </a>
-</div>
+A web platform focused on sustainability, encouraging the donation and exchange of used items.
 
-<!-- Tip: add a screenshot of FlyAway to the repo and show it here:
-<img src="assets/flyaway.png" width="80%" alt="FlyAway preview" />
-GitHub does not render <iframe>, so a screenshot is the best preview. -->
+**Technologies:** PHP · MySQL · JavaScript · HTML · CSS
 
----
+[View Repository](https://github.com/Mynjko2008/Eco-Troca-Facil)
 
-## 📈 GitHub Stats
+### ✈️ FlyAway
 
-<div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mynjko2008&show_icons=true&theme=tokyonight&hide_border=true&title_color=00BFFF&icon_color=00BFFF" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mynjko2008&layout=compact&theme=tokyonight&hide_border=true&title_color=00BFFF" alt="Top languages" />
-</div>
+A travel-themed web project focused on interface development and responsive design.
 
----
+**Technologies:** HTML · CSS · JavaScript
 
-## 💬 Quote
+[View Project](https://mynjko2008.github.io/FlyAway/FlyAway.html) · [Repository](https://github.com/Mynjko2008/FlyAway)
 
-> "Learning to code changed my life. At 15, I built my first music player in C# without even owning a computer. Today, I keep studying with dedication to build my future through technology."
-> — *Arthur Mynjko*
+### 🧅 Onion Systems
+
+An academic software development project focused on supporting small businesses with contract and service-request management.
+
+**Technologies:** React · PHP · JavaScript · MySQL
+
+[View Repository](https://github.com/Mynjko2008/Onion_Systems)
 
 ---
 
-<div align="center">
+## GitHub Overview
 
-**Let's connect!** 📫 [amynjko@gmail.com](mailto:amynjko@gmail.com)
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Mynjko2008&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Mynjko2008\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mynjko2008&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Mynjko2008\&layout=compact\&theme=transparent\&hide_border=true)" alt="Most used languages" /> \</p>
 
-</div>
+---
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=DB282D&height=120&section=footer" alt="footer"/>
+## Currently
+
+I'm working on improving my programming fundamentals, developing personal and academic projects, and preparing for the next steps in my career in technology.
+
+**Always learning. Always building.**
